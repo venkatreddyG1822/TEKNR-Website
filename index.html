@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEKNR IT Solutions | Web & Mobile App Development</title>
+  <link rel="icon" href="./Assests/Images/TN_icon.png" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./Assests/css/main.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+</head>
+
+<body>
+  <nav class="sticky-top">
+    <div class="wrapper">
+      <div class="logo">
+        <a href="./index.html">
+          <img src="./Assests/Images/logo.png" alt="TEKNR IT Solutions" />
+        </a>
+      </div>
+
+      <input type="radio" name="slider" id="menu-btn" />
+      <input type="radio" name="slider" id="close-btn" />
+
+      <ul class="nav-links m-auto">
+        <label for="close-btn" class="btn close-btn" style="background-color: none !important">
+          <i class="ri-menu-3-line"></i>
+        </label>
+
+        <li>
+          <a href="./index.html" class="nav-link-active" aria-current="page">Home</a>
+        </li>
+
+        <li>
+          <a href="./Pages/about.html">About</a>
+        </li>
+
+        <li class="home_service_list">
+          <a href="./Pages/services.html" class="desktop-item">
+            Services &#8595;
+          </a>
+          <input type="checkbox" id="showDrop3" />
+          <label for="showDrop3" class="mobile-item">
+            Services
+          </label>
+          <ul class="drop-menu">
+            <li>
+              <a href="./Pages/web%20development.html">Web Development</a>
+            </li>
+            <li>
+              <a href="./Pages/Mobile%20App%20Development.html">Mobile App Development</a>
+            </li>
+            <li>
+              <a href="./Pages/Custom%20Software%20Solutions.html">Custom Software Solutions</a>
+            </li>
+            <li>
+              <a href="./Pages/Product%20Development.html">Product Development</a>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="./Pages/blogs.html">Blog</a>
+        </li>
+
+        <li>
+          <a href="./Pages/career.html">Careers</a>
+        </li>
+        <li>
+          <a href="./Pages/contact.html">Contact</a>
+        </li>
+      </ul>
+
+      <label for="menu-btn" class="btn menu-btn" style="background-color: none !important">
+        <i class="ri-menu-3-line"></i>
+      </label>
+    </div>
+  </nav>
+
+  <main>
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-primary"></div>
+      <div class="hero-orb hero-orb-secondary"></div>
+
+      <div class="container hero-container">
+        <div class="hero-copy">
+          <span class="hero-badge">Web & App Development Experts</span>
+          <h1 id="hero-title">
+            We Build <span>High-Performance Websites</span> & Mobile Apps
+            <span>That Scale</span>
+          </h1>
+          <p>
+            We engineer secure, scalable web and mobile applications that help enterprises
+            modernize operations, accelerate growth, and deliver measurable digital impact.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./Pages/contact.html" class="btn btn-primary btn-lg">Start Your Project</a>
+            <a href="./Pages/services.html" class="btn btn-outline btn-lg">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="TEKNR IT Solutions delivery dashboard">
+          <div class="product-preview">
+            <div class="preview-header">
+              <div>
+                <span class="preview-kicker">TEKNR Command Center</span>
+                <strong>Build. Develop. Deliver.</strong>
+              </div>
+              <span class="preview-status">Live</span>
+            </div>
+
+            <div class="preview-metrics">
+              <article class="metric-card">
+                <span>01</span>
+                <strong>Web Development</strong>
+                <small>Scalable websites and platforms</small>
+              </article>
+              <article class="metric-card">
+                <span>02</span>
+                <strong>Mobile Apps</strong>
+                <small>Android, iOS, and cross-platform</small>
+              </article>
+              <article class="metric-card">
+                <span>03</span>
+                <strong>Custom Software</strong>
+                <small>Built around business needs</small>
+              </article>
+            </div>
+
+            <div class="preview-workspace">
+              <div class="workspace-code">
+                <span>build.website()</span>
+                <span>develop.mobileApp()</span>
+                <span>deliver.product()</span>
+              </div>
+
+              <div class="workspace-stack">
+                <div>
+                  <b>Web Development</b>
+                  <span>Modern platform build active</span>
+                </div>
+                <div>
+                  <b>Mobile App Development</b>
+                  <span>App experience in progress</span>
+                </div>
+                <div>
+                  <b>Product</b>
+                  <span>Launch pipeline synced</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-timeline">
+              <div>
+                <span></span>
+                <strong>Build</strong>
+              </div>
+              <div>
+                <span></span>
+                <strong>Develop</strong>
+              </div>
+              <div>
+                <span></span>
+                <strong>Deploy</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-mini-badge badge-talent">
+            <i class="ri-team-line"></i>
+            <span>Dedicated delivery team</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-glow services-glow-primary"></div>
+      <div class="services-glow services-glow-secondary"></div>
+
+      <div class="container">
+        <div class="services-intro">
+          <span class="services-eyebrow" data-aos="fade-up" data-aos-duration="900">Our Services</span>
+          <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">What We Build</h2>
+          <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+            We design and develop modern web, mobile, and software solutions that help
+            businesses grow faster and operate smarter.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+            <div class="service-icon">
+              <i class="ri-code-s-slash-line"></i>
+            </div>
+            <span class="service-number">01</span>
+            <h3>Custom Web Development</h3>
+            <p>We build fast, scalable, and modern websites tailored to your business goals.</p>
+          </article>
+
+          <article class="service-card" data-aos="fade-left" data-aos-duration="900" data-aos-delay="180">
+            <div class="service-icon">
+              <i class="ri-smartphone-line"></i>
+            </div>
+            <span class="service-number">02</span>
+            <h3>Mobile App Development</h3>
+            <p>
+              We create powerful mobile applications focused on performance, user experience,
+              and growth.
+            </p>
+          </article>
+
+          <article class="service-card" data-aos="fade-right" data-aos-duration="900" data-aos-delay="260">
+            <div class="service-icon">
+              <i class="ri-rocket-line"></i>
+            </div>
+            <span class="service-number">03</span>
+            <h3>Product Engineering</h3>
+            <p>From idea to launch, we craft digital products that solve real business problems.</p>
+          </article>
+
+          <article class="service-card" data-aos="fade-up" data-aos-duration="900" data-aos-delay="340">
+            <div class="service-icon">
+              <i class="ri-settings-3-line"></i>
+            </div>
+            <span class="service-number">04</span>
+            <h3>Custom Software Solutions</h3>
+            <p>We develop tailored software that streamlines operations and improves efficiency.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section" id="why-choose-us">
+      <div class="why-glow why-glow-primary"></div>
+      <div class="why-glow why-glow-secondary"></div>
+
+      <div class="container">
+        <div class="why-layout">
+          <div class="why-content">
+            <span class="why-eyebrow" data-aos="fade-up" data-aos-duration="900">Why Choose Us</span>
+            <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+              Why Businesses Choose Us
+            </h2>
+            <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+              We combine expert engineering, modern technologies, and a results-driven
+              approach to deliver digital solutions that truly perform.
+            </p>
+
+            <div class="why-proof-panel" data-aos="fade-up" data-aos-duration="900" data-aos-delay="280">
+              <div>
+                <strong>Build</strong>
+                <span>Modern web and mobile products</span>
+              </div>
+              <div>
+                <strong>Develop</strong>
+                <span>Scalable software with clean execution</span>
+              </div>
+              <div>
+                <strong>Deliver</strong>
+                <span>Complete projects with full ownership</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-feature-cloud" aria-label="Reasons to choose TEKNR IT Solutions">
+            <article class="why-card why-card-left" data-aos="fade-right" data-aos-duration="900" data-aos-delay="100">
+              <div class="why-card-icon">
+                <i class="ri-team-line"></i>
+              </div>
+              <span>01</span>
+              <h3>Enterprise Engineering Team</h3>
+              <p>
+                Our experienced developers handle every project internally, ensuring quality,
+                speed, and reliability.
+              </p>
+            </article>
+
+            <article class="why-card why-card-right" data-aos="fade-left" data-aos-duration="900" data-aos-delay="180">
+              <div class="why-card-icon">
+                <i class="ri-rocket-line"></i>
+              </div>
+              <span>02</span>
+              <h3>End-to-End Delivery</h3>
+              <p>
+                From idea to launch, we manage the entire development process with full
+                ownership.
+              </p>
+            </article>
+
+            <article class="why-card why-card-left" data-aos="fade-right" data-aos-duration="900" data-aos-delay="260">
+              <div class="why-card-icon">
+                <i class="ri-stack-line"></i>
+              </div>
+              <span>03</span>
+              <h3>Scalable Solutions</h3>
+              <p>
+                We build systems that grow with your business using modern and scalable
+                technologies.
+              </p>
+            </article>
+
+            <article class="why-card why-card-right" data-aos="fade-left" data-aos-duration="900" data-aos-delay="340">
+              <div class="why-card-icon">
+                <i class="ri-speed-up-line"></i>
+              </div>
+              <span>04</span>
+              <h3>Performance-Focused Development</h3>
+              <p>
+                We prioritize speed, security, and performance in every product we deliver.
+              </p>
+            </article>
+
+            <article class="why-card why-card-left" data-aos="fade-right" data-aos-duration="900" data-aos-delay="420">
+              <div class="why-card-icon">
+                <i class="ri-user-heart-line"></i>
+              </div>
+              <span>05</span>
+              <h3>Client-Centric Approach</h3>
+              <p>
+                We work closely with you to understand your goals and deliver solutions that
+                match your vision.
+              </p>
+            </article>
+
+            <article class="why-card why-card-right" data-aos="fade-left" data-aos-duration="900" data-aos-delay="500">
+              <div class="why-card-icon">
+                <i class="ri-cpu-line"></i>
+              </div>
+              <span>06</span>
+              <h3>Modern Tech Stack</h3>
+              <p>
+                We use the latest tools and technologies to build future-ready applications.
+              </p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="inside-section" id="inside-teknr">
+      <div class="container">
+        <div class="inside-intro">
+          <span class="inside-eyebrow" data-aos="fade-up" data-aos-duration="900">Inside TEKNR</span>
+          <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+            A Closer Look at Our Team & Workspace
+          </h2>
+          <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+            Real people, real collaboration, and real work behind every solution we deliver.
+          </p>
+        </div>
+
+        <div class="inside-grid" aria-label="Inside TEKNR team and workspace">
+          <figure class="inside-card inside-card-main" data-aos="fade-right" data-aos-duration="900" data-aos-delay="120">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80"
+              alt="Professional team collaborating during a product planning discussion"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Collaboration</span>
+              <strong>Product planning discussions</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="inside-card inside-card-wide" data-aos="fade-left" data-aos-duration="900" data-aos-delay="180">
+            <img
+              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1100&q=80"
+              alt="Business team reviewing project progress in a professional meeting"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Meetings</span>
+              <strong>Clear discussions before every build</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="inside-card inside-card-small" data-aos="fade-up" data-aos-duration="900" data-aos-delay="240">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+              alt="Developer workspace showing code and product engineering tools"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Engineering</span>
+              <strong>Modern development workflow</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="inside-card inside-card-small" data-aos="fade-up" data-aos-duration="900" data-aos-delay="320">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80"
+              alt="Modern office workspace with clean desks and collaborative environment"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>Workspace</span>
+              <strong>Focused delivery environment</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="inside-note" data-aos="fade-up" data-aos-duration="900" data-aos-delay="220">
+          <p>
+            Innovation starts with people. Our in-house team builds reliable digital
+            solutions for modern businesses.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="projects-intro">
+          <span class="projects-eyebrow" data-aos="fade-up" data-aos-duration="900">Our Projects</span>
+          <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">Projects We've Delivered</h2>
+          <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+            Explore some of the web, mobile, and software solutions our in-house team has
+            designed and developed for business needs.
+          </p>
+        </div>
+
+        <div class="project-case-list">
+          <article class="project-case-row" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+            <div class="project-case-preview" data-aos="fade-right" data-aos-duration="900" data-aos-delay="160">
+              <div class="case-browser-ui case-business-site">
+                <div class="case-browser-bar">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <small>clientsite.com</small>
+                </div>
+                <div class="case-site-nav">
+                  <strong>VertexCo</strong>
+                  <nav>
+                    <span>Services</span>
+                    <span>Work</span>
+                    <span>Contact</span>
+                  </nav>
+                  <em>Get Quote</em>
+                </div>
+                <div class="case-site-hero">
+                  <div>
+                    <small>Business Solutions</small>
+                    <h4>Grow Your Digital Presence</h4>
+                    <p>Professional services built for modern customers.</p>
+                    <button type="button">Start Now</button>
+                  </div>
+                  <aside>
+                    <b>48%</b>
+                    <span>Lead Growth</span>
+                  </aside>
+                </div>
+                <div class="case-site-cards">
+                  <article>
+                    <i class="ri-line-chart-line"></i>
+                    <strong>Brand Reach</strong>
+                  </article>
+                  <article>
+                    <i class="ri-shield-check-line"></i>
+                    <strong>Secure Flow</strong>
+                  </article>
+                  <article>
+                    <i class="ri-customer-service-2-line"></i>
+                    <strong>Customer Care</strong>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-case-content" data-aos="fade-left" data-aos-duration="900" data-aos-delay="220">
+              <span class="project-category">Web Development</span>
+              <h3>Corporate Business Website</h3>
+              <p>
+                A professional business website built to strengthen digital presence,
+                improve user engagement, and support lead generation.
+              </p>
+              <ul class="project-highlights">
+                <li>Responsive Design</li>
+                <li>User-Friendly Interface</li>
+                <li>Secure System</li>
+              </ul>
+              <div class="project-result">Designed for customer engagement</div>
+            </div>
+          </article>
+
+          <article class="project-case-row project-case-row-reverse" data-aos="fade-up" data-aos-duration="900" data-aos-delay="160">
+            <div class="project-case-preview" data-aos="fade-left" data-aos-duration="900" data-aos-delay="220">
+              <div class="case-browser-ui case-storefront">
+                <div class="case-browser-bar">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <small>storefront.app</small>
+                </div>
+                <div class="case-store-header">
+                  <strong>NovaMart</strong>
+                  <div>
+                    <span>Search products</span>
+                    <i class="ri-shopping-bag-3-line"></i>
+                  </div>
+                </div>
+                <div class="case-store-layout">
+                  <div class="case-store-feature">
+                    <small>Featured</small>
+                    <h4>Smart Home Bundle</h4>
+                    <p>Secure checkout and inventory synced in real time.</p>
+                    <button type="button">Add to Cart</button>
+                  </div>
+                  <div class="case-store-products">
+                    <article>
+                      <b>Wireless Hub</b>
+                      <span>$129</span>
+                    </article>
+                    <article>
+                      <b>Smart Sensor</b>
+                      <span>$49</span>
+                    </article>
+                    <article>
+                      <b>Pro Camera</b>
+                      <span>$199</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-case-content" data-aos="fade-right" data-aos-duration="900" data-aos-delay="280">
+              <span class="project-category">Custom Web Solution</span>
+              <h3>E-Commerce Platform</h3>
+              <p>
+                A scalable online store developed with a seamless shopping experience,
+                efficient product handling, and secure user flow.
+              </p>
+              <ul class="project-highlights">
+                <li>Scalable Architecture</li>
+                <li>Secure System</li>
+                <li>Custom Built Solution</li>
+              </ul>
+              <div class="project-result">Developed for business growth</div>
+            </div>
+          </article>
+
+          <article class="project-case-row" data-aos="fade-up" data-aos-duration="900" data-aos-delay="220">
+            <div class="project-case-preview" data-aos="fade-right" data-aos-duration="900" data-aos-delay="280">
+              <div class="case-mobile-preview">
+                <div class="case-phone-frame">
+                  <div class="case-phone-top">
+                    <span>9:41</span>
+                    <b>TopApps</b>
+                    <i class="ri-notification-3-line"></i>
+                  </div>
+                  <div class="case-app-hero">
+                    <small>Top mobile products</small>
+                    <h4>Business App Suite</h4>
+                    <p>Live usage insights and app performance</p>
+                  </div>
+                  <div class="case-app-actions">
+                    <button type="button">
+                      <i class="ri-apps-2-line"></i>
+                      Explore
+                    </button>
+                    <button type="button">
+                      <i class="ri-rocket-line"></i>
+                      Launch
+                    </button>
+                  </div>
+                  <div class="case-app-list">
+                    <article>
+                      <i class="ri-tools-line"></i>
+                      <div>
+                        <b>Customer Portal</b>
+                        <span>4.9 app rating</span>
+                      </div>
+                    </article>
+                    <article>
+                      <i class="ri-customer-service-2-line"></i>
+                      <div>
+                        <b>Operations App</b>
+                        <span>12K active users</span>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-case-content" data-aos="fade-left" data-aos-duration="900" data-aos-delay="340">
+              <span class="project-category">App Development</span>
+              <h3>Mobile Service Application</h3>
+              <p>
+                A customer-focused mobile application designed to improve accessibility,
+                service interaction, and user convenience.
+              </p>
+              <ul class="project-highlights">
+                <li>User-Friendly Interface</li>
+                <li>Secure System</li>
+                <li>Responsive App Experience</li>
+              </ul>
+              <div class="project-result">Built for better service accessibility</div>
+            </div>
+          </article>
+
+          <article class="project-case-row project-case-row-reverse" data-aos="fade-up" data-aos-duration="900" data-aos-delay="280">
+            <div class="project-case-preview" data-aos="fade-left" data-aos-duration="900" data-aos-delay="340">
+              <div class="case-dashboard-ui">
+                <aside class="case-dashboard-sidebar">
+                  <strong>OpsFlow</strong>
+                  <span>Overview</span>
+                  <span>Projects</span>
+                  <span>Reports</span>
+                </aside>
+                <div class="case-dashboard-main">
+                  <header>
+                    <div>
+                      <small>Operations</small>
+                      <h4>Performance Dashboard</h4>
+                    </div>
+                    <button type="button">Export</button>
+                  </header>
+                  <div class="case-dashboard-stats">
+                    <article>
+                      <span>Tasks</span>
+                      <b>248</b>
+                    </article>
+                    <article>
+                      <span>Completed</span>
+                      <b>92%</b>
+                    </article>
+                    <article>
+                      <span>Teams</span>
+                      <b>12</b>
+                    </article>
+                  </div>
+                  <div class="case-dashboard-chart">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="case-dashboard-table">
+                    <div><b>Website Launch</b><span>On Track</span></div>
+                    <div><b>Mobile Release</b><span>Review</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-case-content" data-aos="fade-right" data-aos-duration="900" data-aos-delay="400">
+              <span class="project-category">Software Solution</span>
+              <h3>Custom Operations Dashboard</h3>
+              <p>
+                A business dashboard built to streamline internal workflows, track
+                performance, and simplify decision-making.
+              </p>
+              <ul class="project-highlights">
+                <li>Custom Built Solution</li>
+                <li>Scalable Architecture</li>
+                <li>Operational Visibility</li>
+              </ul>
+              <div class="project-result">Built for operational efficiency</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-cta" data-aos="fade-up" data-aos-duration="900" data-aos-delay="220">
+          <div>
+            <h3>Have a project in mind?</h3>
+            <p>Let's turn your idea into a scalable digital solution.</p>
+          </div>
+          <a href="./Pages/contact.html" class="btn btn-primary btn-lg">Start Your Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="testimonials-intro">
+          <span class="testimonials-eyebrow" data-aos="fade-up" data-aos-duration="900">Testimonials</span>
+          <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">What Our Clients Say</h2>
+          <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+            We deliver reliable web and mobile solutions that help businesses grow,
+            scale, and succeed.
+          </p>
+        </div>
+
+        <div class="testimonials-slider" data-testimonial-slider data-aos="fade-up" data-aos-duration="900" data-aos-delay="180">
+          <div class="testimonials-viewport" data-testimonial-viewport>
+            <div class="testimonials-track">
+              <article class="testimonial-card testimonial-card-orange is-active" data-testimonial-card data-aos="fade-right" data-aos-duration="900" data-aos-delay="120">
+                <div class="testimonial-quote-icon">&ldquo;</div>
+                <blockquote>
+                  &ldquo;TEKNR IT SOLUTIONS delivered our project on time with excellent
+                  quality. Their communication and technical expertise made the entire
+                  process smooth.&rdquo;
+                </blockquote>
+                <div class="testimonial-client">
+                  <h3>Ravi Kumar</h3>
+                  <p>Operations Manager, Nexa Business Solutions</p>
+                </div>
+              </article>
+
+              <article class="testimonial-card testimonial-card-red" data-testimonial-card data-aos="fade-left" data-aos-duration="900" data-aos-delay="180">
+                <div class="testimonial-quote-icon">&ldquo;</div>
+                <blockquote>
+                  &ldquo;Working with TEKNR IT SOLUTIONS has been a great experience. Their
+                  team built a scalable solution that helped us grow efficiently.&rdquo;
+                </blockquote>
+                <div class="testimonial-client">
+                  <h3>Anjali Sharma</h3>
+                  <p>Director, BrightPath Technologies</p>
+                </div>
+              </article>
+
+              <article class="testimonial-card testimonial-card-orange" data-testimonial-card>
+                <div class="testimonial-quote-icon">&ldquo;</div>
+                <blockquote>
+                  &ldquo;Their in-house team handled everything professionally from planning
+                  to delivery. The final product exceeded our expectations.&rdquo;
+                </blockquote>
+                <div class="testimonial-client">
+                  <h3>Vikram Reddy</h3>
+                  <p>Project Lead, UrbanEdge Services</p>
+                </div>
+              </article>
+
+              <article class="testimonial-card testimonial-card-red" data-testimonial-card>
+                <div class="testimonial-quote-icon">&ldquo;</div>
+                <blockquote>
+                  &ldquo;We appreciated their structured approach and commitment to quality.
+                  The solution they delivered improved our workflow significantly.&rdquo;
+                </blockquote>
+                <div class="testimonial-client">
+                  <h3>Suresh Patel</h3>
+                  <p>CEO, Apex Business Group</p>
+                </div>
+              </article>
+
+              <article class="testimonial-card testimonial-card-orange" data-testimonial-card>
+                <div class="testimonial-quote-icon">&ldquo;</div>
+                <blockquote>
+                  &ldquo;The team understood our requirements clearly and delivered a modern,
+                  user-friendly platform that supports our business growth.&rdquo;
+                </blockquote>
+                <div class="testimonial-client">
+                  <h3>Meena Iyer</h3>
+                  <p>Founder, Innovate Solutions</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="testimonial-dots" role="tablist" aria-label="Choose testimonial">
+            <button class="testimonial-dot is-active" type="button" data-testimonial-dot aria-label="Show Ravi Kumar testimonial" aria-current="true"></button>
+            <button class="testimonial-dot" type="button" data-testimonial-dot aria-label="Show Anjali Sharma testimonial" aria-current="false"></button>
+            <button class="testimonial-dot" type="button" data-testimonial-dot aria-label="Show Vikram Reddy testimonial" aria-current="false"></button>
+            <button class="testimonial-dot" type="button" data-testimonial-dot aria-label="Show Suresh Patel testimonial" aria-current="false"></button>
+            <button class="testimonial-dot" type="button" data-testimonial-dot aria-label="Show Meena Iyer testimonial" aria-current="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-registration-section" id="get-started">
+      <div class="container">
+        <div class="faq-registration-intro">
+          <span class="faq-registration-eyebrow" data-aos="fade-up" data-aos-duration="900">Get Started</span>
+          <h2 data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">Have Questions? Let&rsquo;s Talk</h2>
+          <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+            Find quick answers to common business questions or send us your project
+            details through the form.
+          </p>
+        </div>
+
+        <div class="faq-registration-layout">
+          <div class="faq-panel" data-aos="fade-right" data-aos-duration="900" data-aos-delay="120">
+            <details class="faq-item">
+              <summary>
+                <span>How do you start a new project?</span>
+                <i class="ri-add-line"></i>
+              </summary>
+              <p>
+                We begin by understanding your goals, requirements, and target users.
+                This helps us define the right solution and create a clear roadmap.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can your solutions scale with business growth?</span>
+                <i class="ri-add-line"></i>
+              </summary>
+              <p>
+                Yes, we build scalable digital solutions using modern technologies.
+                Our focus is long-term performance, flexibility, and growth.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Do you provide support after project launch?</span>
+                <i class="ri-add-line"></i>
+              </summary>
+              <p>
+                Yes, we offer post-launch support and maintenance to keep your
+                solution updated, secure, and aligned with business needs.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How do you ensure project quality?</span>
+                <i class="ri-add-line"></i>
+              </summary>
+              <p>
+                We follow a structured process with careful testing and performance
+                checks to deliver reliable, user-friendly solutions.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Do you build custom solutions for each client?</span>
+                <i class="ri-add-line"></i>
+              </summary>
+              <p>
+                Yes, every project is tailored to business-specific goals and
+                requirements, so the final solution matches your vision.
+              </p>
+            </details>
+          </div>
+
+          <form class="client-registration-card" data-aos="fade-left" data-aos-duration="900" data-aos-delay="180">
+            <div class="form-card-heading">
+              <span>Client Registration</span>
+              <h3>Share Your Project Details</h3>
+              <p>We&rsquo;ll get back to you within 24 hours.</p>
+            </div>
+
+            <div class="form-grid">
+              <label>
+                <input type="text" name="name" placeholder="Your name" aria-label="Name" required />
+              </label>
+
+              <label>
+                <input type="email" name="email" placeholder="you@example.com" aria-label="Email" required />
+              </label>
+
+              <label>
+                <input
+                  type="tel"
+                  name="phone"
+                  inputmode="numeric"
+                  pattern="[0-9]*"
+                  maxlength="15"
+                  placeholder="Enter phone number"
+                  aria-label="Phone Number"
+                  data-phone-input
+                  required
+                />
+              </label>
+
+              <label>
+                <select name="project-type" aria-label="Project Type" required>
+                  <option value="">Select project type</option>
+                  <option value="web-development">Web Development</option>
+                  <option value="mobile-app-development">Mobile App Development</option>
+                  <option value="custom-software">Custom Software</option>
+                  <option value="general-inquiry">General Inquiry</option>
+                </select>
+              </label>
+
+              <label class="form-field-full">
+                <textarea name="message" rows="5" placeholder="Tell us about your project goals" aria-label="Message"></textarea>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg">Start Your Project</button>
+            <p class="form-note">We&rsquo;ll get back to you within 24 hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section>
+    <section class="footer_sec" data-aos="zoom-in" data-aos-duration="2000">
+      <footer>
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-3 col-md-6 footer_1">
+              <div class="footer_img">
+                <img src="./Assests/Images/TN_icon.png" class="img-fluid" alt="TEKNR IT Solutions icon" />
+              </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+              <h5>Pages</h5>
+              <p><a href="./index.html">Home</a></p>
+              <p><a href="./Pages/about.html">About</a></p>
+              <p><a href="./Pages/services.html">Services</a></p>
+              <p><a href="./Pages/blogs.html">Blogs</a></p>
+              <p><a href="./Pages/career.html">Careers</a></p>
+              <p><a href="./Pages/contact.html">Contact</a></p>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <h5>What We Deliver</h5>
+              <p><a href="./Pages/web%20development.html">Web Development</a></p>
+              <p><a href="./Pages/Mobile%20App%20Development.html">Mobile App Development</a></p>
+              <p><a href="./Pages/Custom%20Software%20Solutions.html">Custom Software Solutions</a></p>
+              <p><a href="./Pages/Product%20Development.html">Product Development</a></p>
+              <!--
+              <p><a href="#">Machine learning & Data Analytics</a></p>
+              <p><a href="#">Salesforce Implementation and Support Services</a></p>
+              <p><a href="#">Engineering and Technical Services</a></p>
+              <p><a href="#">IT Infrastructure</a></p>
+              -->
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer_social">
+              <h5>Address</h5>
+              <p>
+                <a href="#" target="_blank">
+                  <i class="ri-map-pin-user-line"></i>
+                  <b>India</b><br />
+                  Reliance Velli Building, Ground floor, Image hospital road,
+                  Madhapur, Hitech city, Hyderabad - 500081
+                </a>
+              </p>
+
+              <p>
+                <a href="#" target="_blank">
+                  <i class="ri-map-pin-user-line"></i>
+                  <b>U.S.A</b><br />
+                  30 N Gould St Ste N Sheridan, WY 82801, USA
+                </a>
+              </p>
+
+              <p>
+                <a href="tel:+919666776899">
+                  <i class="ri-customer-service-fill"></i> +91 9666776899
+                </a>
+              </p>
+              <p>
+                <a href="tel:+9104045589555">
+                  <i class="ri-customer-service-fill"></i> 040-45589555
+                </a>
+              </p>
+              <p>
+                <a href="mailto:info@teknr.com" target="_blank">
+                  <i class="ri-mail-unread-fill"></i> info@teknr.com
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container footer_content">
+          <hr />
+          <p>
+            TEKNR IT SOLUTIONS builds and delivers reliable digital products
+            tailored to business needs. Our in-house expert team develops modern
+            websites, mobile apps, custom software solutions, and product-driven
+            platforms that help organizations grow faster and scale smarter.
+          </p>
+
+          <h4>Follow us</h4>
+          <div class="social-links">
+            <a href="https://x.com/TekNRIt" target="_blank" rel="noopener" aria-label="Twitter">
+              <i class="ri-twitter-x-fill"></i>
+            </a>
+
+            <a
+              href="https://www.facebook.com/profile.php?id=61584610833296&sk=followers"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+            >
+              <i class="ri-facebook-fill"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/company/teknr-it/posts/?feedView=all"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+            >
+              <i class="ri-linkedin-fill"></i>
+            </a>
+
+            <a href="https://www.instagram.com/teknrit/" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="ri-instagram-line"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <hr style="margin: 0px !important" />
+
+    <div class="text-center sub_fooetr">
+      <p>&copy; TEKNR IT SOLUTIONS. All Rights Reserved.</p>
+    </div>
+
+    <div class="floating-icons">
+      <a href="tel:+919666776899" class="icon">
+        <span class="red_fixed_button">Reach Our Team</span>
+      </a>
+    </div>
+  </section>
+
+  <div id="scrollToTop" onclick="scrollToTop()">Top</div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./Assests/js/main.js"></script>
+</body>
+
+</html>

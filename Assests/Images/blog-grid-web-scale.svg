@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Scalable web applications article cover</title>
+  <desc id="desc">A browser-style editorial cover showing a modern business website and performance cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="66" x2="1094" y2="684" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F3F3F3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="278" y1="204" x2="902" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FE9702"/>
+      <stop offset="1" stop-color="#BE1E2D"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="750" rx="32" fill="url(#bg)"/>
+  <circle cx="1026" cy="120" r="124" fill="#FE9702" opacity="0.08"/>
+  <circle cx="180" cy="656" r="138" fill="#BE1E2D" opacity="0.06"/>
+  <g filter="url(#shadow)">
+    <rect x="112" y="96" width="976" height="558" rx="28" fill="#FFFFFF"/>
+    <rect x="112" y="96" width="976" height="54" rx="28" fill="#F7F7F7"/>
+    <circle cx="150" cy="123" r="7" fill="#BE1E2D" opacity="0.75"/>
+    <circle cx="174" cy="123" r="7" fill="#FE9702" opacity="0.8"/>
+    <circle cx="198" cy="123" r="7" fill="#000000" opacity="0.16"/>
+    <rect x="234" y="110" width="186" height="26" rx="13" fill="#FFFFFF" stroke="#ECECEC"/>
+    <rect x="164" y="196" width="356" height="404" rx="24" fill="#FBFBFB"/>
+    <text x="164" y="240" fill="#BE1E2D" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">WEB DEVELOPMENT</text>
+    <text x="164" y="296" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="800">Scalable Web</text>
+    <text x="164" y="344" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="800">Applications for</text>
+    <text x="164" y="392" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="800">Modern</text>
+    <text x="164" y="440" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="800">Businesses</text>
+    <rect x="164" y="484" width="260" height="14" rx="7" fill="#E8E8E8"/>
+    <rect x="164" y="510" width="300" height="14" rx="7" fill="#EEEEEE"/>
+    <rect x="164" y="536" width="228" height="14" rx="7" fill="#EEEEEE"/>
+    <rect x="560" y="196" width="476" height="202" rx="24" fill="#F5F5F5"/>
+    <rect x="590" y="226" width="132" height="14" rx="7" fill="#111111" opacity="0.08"/>
+    <rect x="590" y="260" width="168" height="14" rx="7" fill="#111111" opacity="0.05"/>
+    <path d="M600 348C640 330 670 344 706 318C736 296 770 298 802 318C830 336 856 374 904 354C940 338 964 292 998 272" stroke="url(#accent)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M600 364H994" stroke="#DFDFDF" stroke-width="2" stroke-linecap="round"/>
+    <rect x="560" y="422" width="144" height="134" rx="20" fill="#FFFFFF"/>
+    <rect x="726" y="422" width="144" height="134" rx="20" fill="#FFFFFF"/>
+    <rect x="892" y="422" width="144" height="134" rx="20" fill="#FFFFFF"/>
+    <text x="588" y="462" fill="#6A6A6A" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">LATENCY</text>
+    <text x="588" y="512" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="800">32ms</text>
+    <text x="754" y="462" fill="#6A6A6A" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">UPTIME</text>
+    <text x="754" y="512" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="800">99.9%</text>
+    <text x="920" y="462" fill="#6A6A6A" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">LOAD</text>
+    <text x="920" y="512" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="800">1.4s</text>
+  </g>
+</svg>

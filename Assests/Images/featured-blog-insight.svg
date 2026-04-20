@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Featured blog cover about modern web solutions</title>
+  <desc id="desc">A realistic editorial-style blog thumbnail showing a browser window with a modern business website interface and analytics cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="92" x2="1084" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F3F3F3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="228" y1="218" x2="930" y2="704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FE9702"/>
+      <stop offset="1" stop-color="#BE1E2D"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="40" fill="url(#bg)"/>
+  <rect x="66" y="66" width="1068" height="768" rx="32" fill="#FAFAFA" stroke="#E9E9E9"/>
+  <circle cx="1038" cy="154" r="126" fill="#FE9702" opacity="0.08"/>
+  <circle cx="172" cy="764" r="142" fill="#BE1E2D" opacity="0.06"/>
+
+  <g filter="url(#shadow)">
+    <rect x="132" y="138" width="936" height="568" rx="28" fill="#FFFFFF"/>
+    <rect x="132" y="138" width="936" height="58" rx="28" fill="#F7F7F7"/>
+    <circle cx="172" cy="167" r="7" fill="#BE1E2D" opacity="0.75"/>
+    <circle cx="196" cy="167" r="7" fill="#FE9702" opacity="0.8"/>
+    <circle cx="220" cy="167" r="7" fill="#000000" opacity="0.16"/>
+    <rect x="256" y="154" width="188" height="26" rx="13" fill="#FFFFFF" stroke="#ECECEC"/>
+    <rect x="896" y="154" width="132" height="26" rx="13" fill="#FFFFFF" stroke="#ECECEC"/>
+
+    <rect x="172" y="234" width="352" height="416" rx="24" fill="#FBFBFB"/>
+    <text x="172" y="282" fill="#BE1E2D" font-family="Poppins, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">WEB DEVELOPMENT</text>
+    <text x="172" y="338" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="800">How Modern Web</text>
+    <text x="172" y="388" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="800">Solutions Help</text>
+    <text x="172" y="438" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="800">Businesses Scale</text>
+    <text x="172" y="488" fill="#111111" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="800">Faster</text>
+    <rect x="172" y="526" width="260" height="16" rx="8" fill="#EAEAEA"/>
+    <rect x="172" y="554" width="300" height="16" rx="8" fill="#EFEFEF"/>
+    <rect x="172" y="582" width="238" height="16" rx="8" fill="#EFEFEF"/>
+    <rect x="172" y="620" width="160" height="12" rx="6" fill="#171717" opacity="0.08"/>
+    <rect x="340" y="620" width="94" height="12" rx="6" fill="url(#accent)" opacity="0.2"/>
+
+    <rect x="548" y="234" width="480" height="248" rx="24" fill="#F6F6F6"/>
+    <rect x="578" y="264" width="160" height="16" rx="8" fill="#171717" opacity="0.08"/>
+    <rect x="578" y="294" width="220" height="16" rx="8" fill="#171717" opacity="0.06"/>
+    <rect x="578" y="340" width="168" height="108" rx="18" fill="#FFFFFF"/>
+    <rect x="764" y="340" width="234" height="108" rx="18" fill="#FFFFFF"/>
+    <path d="M598 420C622 384 646 380 676 354C698 336 722 336 746 366" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <rect x="786" y="362" width="64" height="12" rx="6" fill="#EFEFEF"/>
+    <rect x="786" y="386" width="116" height="12" rx="6" fill="#F0F0F0"/>
+    <rect x="786" y="410" width="94" height="12" rx="6" fill="#F0F0F0"/>
+    <circle cx="946" cy="392" r="22" fill="url(#accent)" opacity="0.12"/>
+    <path d="M936 392h20" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M946 382v20" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="548" y="506" width="480" height="144" rx="24" fill="#FFFFFF"/>
+    <rect x="580" y="542" width="96" height="14" rx="7" fill="#171717" opacity="0.08"/>
+    <rect x="580" y="576" width="394" height="12" rx="6" fill="#F0F0F0"/>
+    <rect x="580" y="602" width="320" height="12" rx="6" fill="#F0F0F0"/>
+    <rect x="580" y="628" width="196" height="12" rx="6" fill="#F0F0F0"/>
+    <rect x="906" y="538" width="84" height="84" rx="20" fill="#F9F2E9"/>
+    <rect x="924" y="556" width="48" height="48" rx="14" fill="url(#accent)"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <rect x="284" y="726" width="632" height="44" rx="22" fill="#E6E6E6"/>
+    <rect x="328" y="736" width="544" height="12" rx="6" fill="#D7D7D7"/>
+  </g>
+</svg>
